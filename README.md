@@ -1,31 +1,22 @@
-# 🕒 FastAPI Scheduler Microservice
+# FastAPI Scheduler Backend
 
-A production-ready backend microservice for scheduling and managing jobs built with **FastAPI**, **PostgreSQL**, and **SQLAlchemy (async)**.
+This project is a backend microservice built with FastAPI, SQLAlchemy (async), and PostgreSQL.  
+It provides APIs to schedule and manage background jobs with support for time-based and interval-based triggers.
 
----
+## Tech Stack
 
-## 🚀 Features
-- Create, list, and view scheduled jobs
-- Async PostgreSQL integration with SQLAlchemy
-- Dockerized setup
-- Alembic for database migrations
-- Fully modular, production-grade project layout
+- Python 3.13  
+- FastAPI  
+- SQLAlchemy (Async)  
+- Alembic  
+- PostgreSQL  
+- Uvicorn
 
----
+## Features
 
-## 🧩 API Endpoints
-| Method | Endpoint       | Description                |
-|---------|----------------|----------------------------|
-| GET     | `/jobs`        | List all jobs              |
-| GET     | `/jobs/{id}`   | Retrieve job by ID         |
-| POST    | `/jobs`        | Create a new job           |
-| GET     | `/healthz`     | Health check endpoint      |
-
----
-
-## ⚙️ Setup & Run
-
-### **1️⃣ Clone**
-```bash
-git clone https://github.com/yourusername/fastapi-scheduler-backend.git
-cd fastapi-scheduler-backend
+- Job scheduling and persistence  
+- REST API endpoints for job management  
+- Asynchronous database operations  
+- Alembic-based migrations  
+- Environment-based configuration  
+- Clean and modular project structure
